@@ -1,0 +1,140 @@
+.item {
+    transition:ease-in-out 0.2s;
+}
+
+.item:hover {
+    background-color: rgb(54, 54, 54);
+    padding: 5px;
+}
+
+.showmores {
+    text-decoration: underline;
+    color: rgb(0, 130, 211);
+    margin: 20px auto;
+}
+
+.places {
+height: 45px;
+outline: none;
+}
+
+.texts {
+    color: rgb(0, 125, 197);
+}
+
+.hrs {
+    background-color: rgb(47, 47, 47);
+    height: 0.1px;
+    width: 96%;
+    left: 6px;
+    position: relative;
+}
+
+.hrss {
+        background-color: rgb(47, 47, 47);
+    height: 0.1px;
+    width: 100%;
+    position: relative;
+    top: 50px;
+}
+
+.navbar {
+    transition: 0.5s;
+    width: fit-content;
+}
+.navbar:hover {
+    background-color: rgb(109, 109, 109);
+    transform: scale(1.1);
+}
+
+.imagess img {
+    width: 30px;
+}
+
+.blueicons {
+    transition: 0.5s;
+    border-radius: 15px;
+}
+
+.blueiconss {
+    justify-content: center;
+}
+
+.blueicons:hover {
+    background-color: rgb(123, 123, 123);
+}
+
+.button {
+    background-color: rgb(0, 90, 193);
+    text-align: center;
+    border-radius:100px;
+    width: 150px;
+}
+
+.sidebar {
+    margin-left: 60px;
+}
+
+.posts {
+    margin: 10px;
+    border-radius: 20px;
+    transition: 0.5s;
+    padding: 10px;
+    background-color: rgb(41, 41, 41);
+    height: auto;
+}
+
+.posts:hover {
+    background-color: rgb(63, 63, 63);
+    border: none
+}
+
+.imagesss {
+left: -35px;
+top: 10px;
+position: relative;
+width: 300px;
+}
+
+.image {
+    width: 70px;
+}
+
+.textss {
+    position: relative;
+    left: -24px;
+    font-size: 11px;
+}
+
+.textss:hover {
+    text-decoration: underline;
+}
+
+.time {
+    font-size: 11px;
+    left: -20px;
+    position: relative;
+    color: gray;
+}
+
+.title {
+    position: relative;
+    left: -20px;
+}
+
+.icons {
+    justify-content: center;
+    gap:40px;
+    transition: 0.5s;
+}
+
+.icons:hover {
+    background-color: rgb(167, 167, 167);
+    border-radius: 15px;
+}
+
+.icon {
+    transition: 0.5s;
+    cursor: pointer;
+}
+
